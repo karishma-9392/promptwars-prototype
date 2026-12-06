@@ -1,0 +1,11 @@
+
+input {
+  color: #111827 !important;
+  background-color: #ffffff !important;
+  caret-color: #111827 !important;
+}
+
+input::placeholder {
+  color: #666666 !important;
+  opacity: 1;
+}
